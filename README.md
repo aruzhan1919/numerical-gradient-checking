@@ -4,15 +4,15 @@ How does the step size affect derivative estimates, and how closely do analytica
 
 ## Data and approach
 
-The [Python exercise](https://github.com/aruzhan1919/topology_derivatives_homework_ml_school/blob/programming-exercise-1/homework3.py) plots three norm balls, checks Jacobians and a sigmoid squared-loss gradient at seeded random points, and differentiates x³ at x = 1. No external data is required.
+The [Python exercise](https://github.com/aruzhan1919/numerical-gradient-checking/blob/programming-exercise-1/homework3.py) plots three norm balls, checks Jacobians and a sigmoid squared-loss gradient at seeded random points, and differentiates x³ at x = 1. No external data is required.
 
 ## Results
 
-In the [saved run](https://github.com/aruzhan1919/topology_derivatives_homework_ml_school/blob/programming-exercise-1/output.txt), the largest absolute discrepancy across the three checks was 2.086 × 10⁻¹⁰. The best sampled forward step was 10⁻⁸ (error 3.97 × 10⁻⁹). The central difference reached 8.03 × 10⁻¹¹ at 10⁻⁶.
+In the [saved run](https://github.com/aruzhan1919/numerical-gradient-checking/blob/programming-exercise-1/output.txt), the largest absolute discrepancy across the three checks was 2.086 × 10⁻¹⁰. The best sampled forward step was 10⁻⁸ (error 3.97 × 10⁻⁹). The central difference reached 8.03 × 10⁻¹¹ at 10⁻⁶.
 
-![Error by step size](https://raw.githubusercontent.com/aruzhan1919/topology_derivatives_homework_ml_school/programming-exercise-1/finite_differences.png)
+![Error by step size](https://raw.githubusercontent.com/aruzhan1919/numerical-gradient-checking/programming-exercise-1/finite_differences.png)
 
-[Compare the three norm balls](https://github.com/aruzhan1919/topology_derivatives_homework_ml_school/blob/programming-exercise-1/norms.png)
+[Compare the three norm balls](https://github.com/aruzhan1919/numerical-gradient-checking/blob/programming-exercise-1/norms.png)
 
 ## Run locally
 
